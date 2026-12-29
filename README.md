@@ -1,5 +1,4 @@
 ## Hi there, I'm Emmanuel
-# Emmanuel Oyewole Oyeniyi  
 **Full-Stack Developer | Backend-Focused | AI/Machine Learning**
 
 I build backend systems that solve real-world problems.
