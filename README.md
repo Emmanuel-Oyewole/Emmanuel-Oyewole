@@ -8,7 +8,9 @@ I'm a Computer Science graduate and Backend Engineer with experience designing a
 
 I enjoy understanding how systems work under the hood, solving engineering problems, and building software that's reliable, maintainable, and scalable.
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,js,ts,nodejs,postgres,supabase,redis,docker,gcp,git,linux,vscode&perline=7" />
+  <a>
+    <img src="https://skillicons.dev/icons?i=python,fastapi,js,ts,nodejs,postgres,supabase,redis,docker,gcp,git,linux,vscode&perline=7" />
+  </a>
 </p>
 
 ### What I Work On
