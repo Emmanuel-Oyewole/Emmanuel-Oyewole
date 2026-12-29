@@ -7,7 +7,7 @@ I build backend systems that solve real-world problems.
 I'm a Computer Science graduate and Backend Engineer with experience designing and developing APIs, building database-driven applications, integrating third-party services, and deploying backend services to the cloud.
 
 I enjoy understanding how systems work under the hood, solving engineering problems, and building software that's reliable, maintainable, and scalable.
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,js,ts,nodejs,postgres,supabase,redis,docker,gcp,git,linux,vscode&perline=7" />
 </p>
 
